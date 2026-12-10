@@ -8,8 +8,8 @@ Replaces spikes and outliers in a signal with the local window median, based on 
 
 - Zero heap allocation — window and scratch buffer are stack-allocated via const generics
 - Iterator adapter — plugs into any float iterator pipeline
-- Fast fixed-size median for small windows (3, 4, 5) via sorting networks
-- Falls back to quickselect for larger windows
+- Branchless sorting networks for small windows (3, 4, 5)
+- Larger windows keep an incrementally sorted copy of the window: O(W) per sample, no quickselect
 
 ## Usage
 ```rust
