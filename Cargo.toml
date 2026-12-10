@@ -1,6 +1,6 @@
 [package]
 name = "hampel_filter"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 description = "Hampel filter for outlier detection in streaming float data"
 authors = ["Radzivon Bartoshyk"]
@@ -9,7 +9,6 @@ keywords = ["hampel", "outlier", "dsp", "filter", "median"]
 categories = ["algorithms", "science"]
 readme = "./README.md"
 documentation = "https://github.com/awxkee/hampel_filter"
-homepage = "https://github.com/awxkee/hampel_filter"
 repository = "https://github.com/awxkee/hampel_filter.git"
 exclude = ["*.jpg", "./assets/*", "*.png"]
 rust-version = "1.89.0"
